@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794870204456",
+    "project_id": "robinnect-44aa6",
+    "storage_bucket": "robinnect-44aa6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794870204456:android:10fe9ef53f764a85e68d1d",
+        "android_client_info": {
+          "package_name": "com.example.realtime_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwXq4WiKIIYffqms6fkWRp_6hko-YyhLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
